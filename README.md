@@ -19,7 +19,8 @@ Two apps for Windows 11 that work well together:
 
 **BBar**
 - Every open window as a small live picture, with a large preview when you point at it
-- Window layouts: one app above, one below, or your own arrangement
+- Window layouts: one app above, one below, or your own arrangement. Dragged out, a window gets its old size back
+- Edited on the bar itself: drag things where you want them, click to hide
 - What you copied in the last week, emoticons and symbols, screenshots of a piece of the screen
 - Desktop icons that open with one click
 - Processor, memory, network and battery, and a cup that keeps the laptop awake
@@ -27,6 +28,8 @@ Two apps for Windows 11 that work well together:
 **BManager**
 - Everything running, grouped by app, with a history. "Why is it slow?" answers in plain words
 - Files in tabs or side by side, single-key shortcuts, folder sizes by themselves
+- Folders open inside the list, and zips open like folders
+- A right-click menu with everything Windows offers, which you can put together yourself
 - Search in folders and inside text, Word, Excel, PowerPoint and PDF files
 - Finds duplicates, big old files and what deleted apps left behind
 - Uninstalls and updates apps, cuts and shrinks videos
