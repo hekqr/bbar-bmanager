@@ -1,0 +1,16 @@
+BBar and BManager use these works of other people, unchanged:
+
+FFmpeg 7.1.1 (folder "video"), LGPL 2.1 or later: LGPL-2.1.txt
+  This software uses libraries from the FFmpeg project under the LGPLv2.1. They are separate
+  files and can be replaced with your own build. The build comes from Krita (krita.org).
+  Source: https://github.com/FFmpeg/FFmpeg/tree/7601055639e789cdeeff793c48eaaf3186a70aad
+  Files beside it: LAME (LGPL, lame.sourceforge.io), Opus, Ogg, Vorbis and Theora (BSD,
+  xiph.org), OpenH264 (BSD, Copyright Cisco Systems, openh264.org), Intel VPL (MIT), zlib
+  (zlib licence), libiconv (LGPL, gnu.org/software/libiconv), libc++ and libunwind (Apache 2.0
+  with LLVM exceptions, llvm.org), winpthreads (MIT, mingw-w64.org)
+
+ManagedShell, Apache License 2.0: Apache-2.0.txt
+  https://github.com/cairoshell/ManagedShell
+
+.NET 10 by Microsoft: NET.txt and "NET third parties.txt"
+  https://github.com/dotnet

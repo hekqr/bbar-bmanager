@@ -1,0 +1,50 @@
+# BBar and BManager
+
+Two apps for Windows 11 that work well together:
+
+- **BBar** replaces the taskbar.
+- **BManager** replaces Task Manager and File Explorer, in one window. Notes (**BNotes**) and a picture viewer (**BView**) come with it.
+
+**[Download the setup file](../../releases/latest)**, open it and press Install.
+
+![The bar](pictures/bar.png)
+
+![Two folders side by side in BManager](pictures/files.png)
+
+## What they do
+
+**BBar**
+- Every open window as a small live picture, with a large preview when you point at it
+- Window layouts: one app above, one below, or your own arrangement
+- What you copied in the last week, emoticons and symbols, screenshots of a piece of the screen
+- Desktop icons that open with one click
+- Processor, memory, network and battery, and a cup that keeps the laptop awake
+
+**BManager**
+- Everything running, grouped by app, with a history. "Why is it slow?" answers in plain words
+- Files in tabs or side by side, single-key shortcuts, folder sizes by themselves
+- Search in folders and inside text, Word, Excel, PowerPoint and PDF files
+- Finds duplicates, big old files and what deleted apps left behind
+- Uninstalls and updates apps, cuts and shrinks videos
+
+English, Polish, Russian and Chinese (Simplified). 14 colour themes, and an editor for your own.
+
+<img src="pictures/layouts.png" width="400" alt="Window layouts"> <img src="pictures/signs.png" width="370" alt="Emoticons and symbols">
+
+## Good to know
+
+- Needs 64-bit Windows 11. No administrator rights, and nothing else has to be installed.
+- **Early, home-made version**, used so far on one laptop. Expect a bug or two, and please [say what went wrong](../../issues).
+- Windows may say "Windows protected your PC", because the apps aren't signed. If you trust them: More info > Run anyway.
+- The Windows taskbar is hidden while BBar runs and comes back when you exit it: right-click an empty part of the bar > Exit BBar.
+- BBar listens to the keyboard for its shortcuts. Exit it before games with strict anti-cheat.
+- Everything stays on your computer; the apps send nothing anywhere. The web is used only when you search it, and Windows' own winget looks for app updates after you agree.
+- To remove it: Windows' Settings > Apps > Installed apps > BBar and BManager.
+
+## Already have it?
+
+Download the small file "Update BBar and BManager" from the [latest version](../../releases/latest), open it and press Update.
+
+## Licence
+
+Free to download and use. The code isn't published, and all rights are reserved: please don't sell the apps or pass them on as your own. They include FFmpeg (LGPL 2.1), ManagedShell (Apache 2.0) and .NET; their licences come with the setup file and are listed [here](licences).
