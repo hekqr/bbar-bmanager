@@ -11,6 +11,10 @@ Two apps for Windows 11 that work well together:
 
 ![Two folders side by side in BManager](pictures/files.png)
 
+![What's running, with its history](pictures/apps.png)
+
+*The apps and files in these pictures are made up.*
+
 ## What they do
 
 **BBar**
@@ -38,12 +42,12 @@ English, Polish, Russian and Chinese (Simplified). 14 colour themes, and an edit
 - Windows may say "Windows protected your PC", because the apps aren't signed. If you trust them: More info > Run anyway.
 - The Windows taskbar is hidden while BBar runs and comes back when you exit it: right-click an empty part of the bar > Exit BBar.
 - BBar listens to the keyboard for its shortcuts. Exit it before games with strict anti-cheat.
-- Everything stays on your computer; the apps send nothing anywhere. The web is used only when you search it, and Windows' own winget looks for app updates after you agree.
+- Everything stays on your computer; the apps send nothing about you anywhere. Once a day they ask GitHub for the newest version's number, which you can switch off. Otherwise the web is used only when you search it, and Windows' own winget looks for app updates after you agree.
 - To remove it: Windows' Settings > Apps > Installed apps > BBar and BManager.
 
 ## Already have it?
 
-Download the small file "Update BBar and BManager" from the [latest version](../../releases/latest), open it and press Update.
+From 0.9.1 on, the apps tell you about a new version by themselves: press Update. From 0.9.0, download the small file "Update BBar and BManager" from the [latest version](../../releases/latest) once, open it and press Update.
 
 ## Licence
 
