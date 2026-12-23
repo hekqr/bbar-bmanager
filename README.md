@@ -33,13 +33,14 @@ Two apps for Windows 11 that work well together:
 - Folders open inside the list, and zips open like folders
 - Files and folders locked with a password (AES-256), used like any folder. 7-Zip opens them too
 - Copies that go on by themselves after a pulled stick, a lost connection or a restart
-- PDFs: join, split and sort pages, mark words, write on them, sign
+- PDFs: read them, find and copy words, follow links; join, split and sort pages, mark words, write on them, sign
 - Pictures, PDFs and videos made just small enough to send
 - Programs that start with Windows can wait until the laptop is calm
 - A right-click menu with everything Windows offers, which you can put together yourself
+- Any file on every disk while you type, also in the Win menu. The list of names stays on your PC
 - Search in folders and inside text, Word, Excel, PowerPoint and PDF files
 - Finds duplicates, big old files, what deleted apps left behind and what grew since last week
-- Makes games and other big folders take up to half the room, where they are; they open as before
+- Makes games and other big folders take up to half the room, where they are; they open as before. Or moves them to another disk, and programs still find them at the old place
 - Uninstalls and updates apps; cuts and shrinks videos, using every graphics chip at once
 
 English, Polish, Russian and Chinese (Simplified). 14 colour themes, and an editor for your own.
