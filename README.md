@@ -3,7 +3,7 @@
 Two apps for Windows 11 that work well together:
 
 - **BBar** replaces the taskbar.
-- **BManager** replaces Task Manager and File Explorer, in one window. Notes (**BNotes**) and a picture viewer (**BView**) come with it.
+- **BManager** replaces Task Manager and File Explorer, in one window. It opens pictures, videos and PDFs too, and notes (**BNotes**) come with it.
 
 **[Download the setup file](../../releases/latest)**, open it and press Install.
 
@@ -23,16 +23,24 @@ Two apps for Windows 11 that work well together:
 - Edited on the bar itself: drag things where you want them, click to hide
 - What you copied in the last week, emoticons and symbols, screenshots of a piece of the screen
 - Desktop icons that open with one click
+- Pause a program from the bar, and open the window you closed last again
+- After a restart, one click opens everything that was open before
 - Processor, memory, network and battery, and a cup that keeps the laptop awake
 
 **BManager**
 - Everything running, grouped by app, with a history. "Why is it slow?" answers in plain words
 - Files in tabs or side by side, single-key shortcuts, folder sizes by themselves
 - Folders open inside the list, and zips open like folders
+- Files and folders locked with a password (AES-256), used like any folder. 7-Zip opens them too
+- Copies that go on by themselves after a pulled stick, a lost connection or a restart
+- PDFs: join, split and sort pages, mark words, write on them, sign
+- Pictures, PDFs and videos made just small enough to send
+- Programs that start with Windows can wait until the laptop is calm
 - A right-click menu with everything Windows offers, which you can put together yourself
 - Search in folders and inside text, Word, Excel, PowerPoint and PDF files
-- Finds duplicates, big old files and what deleted apps left behind
-- Uninstalls and updates apps, cuts and shrinks videos
+- Finds duplicates, big old files, what deleted apps left behind and what grew since last week
+- Makes games and other big folders take up to half the room, where they are; they open as before
+- Uninstalls and updates apps; cuts and shrinks videos, using every graphics chip at once
 
 English, Polish, Russian and Chinese (Simplified). 14 colour themes, and an editor for your own.
 
